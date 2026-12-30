@@ -1,0 +1,2 @@
+KB-103 | Acesso à rede sem fio
+Se a rede corporativa não aparece na lista, desative o modo avião, habilite o Wi-Fi e procure a rede novamente. Registre falhas persistentes com o código NET-31.

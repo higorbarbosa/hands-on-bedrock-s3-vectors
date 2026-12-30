@@ -1,0 +1,2 @@
+KB-101 | Superaquecimento do processador
+O limite térmico pode provocar o desligamento automático do notebook. Desligue o equipamento, desconecte a fonte e aguarde o resfriamento. Use uma superfície rígida e mantenha as saídas de ventilação livres. Se o problema persistir, abra um chamado com o código TERM-17.

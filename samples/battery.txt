@@ -1,0 +1,2 @@
+KB-102 | Falha de alimentação
+Se o notebook desliga ao retirar o carregador, verifique o nível de carga e execute o diagnóstico da bateria. Anexe o relatório ao chamado BAT-23.

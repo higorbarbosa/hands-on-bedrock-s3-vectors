@@ -1,0 +1,2 @@
+KB-104 | Monitor externo sem imagem
+Confira a entrada HDMI selecionada no monitor e teste outro cabo de vídeo. Se a tela continuar preta, registre o código VID-08.
